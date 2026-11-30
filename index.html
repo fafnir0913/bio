@@ -33,7 +33,7 @@
     pointer-events: none;
     z-index: -1;
     object-fit: cover;
-    filter: brightness(0.4);
+    filter: brightness(0.6);
   }
 
   .pfp {
@@ -45,18 +45,18 @@
 </style>
 </head>
 <BODY>
-<video class="bg" src="intro.mp4" autoplay muted loop playsinline></video>
+<img class="bg" src="intro.gif" alt="">
 <img src="pfp.png" class="pfp" alt="my profile picture">
 <h1> Fafnir's Bio </h1>
 <p> wanna check out my discord server?</p>
 <audio id="song" src="track.mp3" controls loop></audio>
 <br>
-<input type="range" id="vol" min="0" max="1" step="0.01" value="1">
+<input type="range" id="vol" min="0" max="1" step="0.01" value="1" oninput="document.getElementById('song').volume = this.value">
 <br>
 <svg class="star" width="200" height="200">
 <polygon points="100,10 121,71 186,72 134,111 153,173 100,136 47,173 66,111 14,72 79,71" fill="white" stroke="mediumpurple" stroke-width="3" />
 </svg>
 <br>
-<a href="https://discord.gg/fwSYQZfZw">discord</a>
+<a href="https://discord.gg">discord</a>
 </body>
 </html>
