@@ -1,7 +1,9 @@
-<!DOCTYPE HTML>
-<HTML>
-<HEAD>
-<TITLE>hello welcome to my bio!</title>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hello welcome to my bio!</title>
 <style>
   body {
     background-color: black;
@@ -42,21 +44,78 @@
     border-radius: 50%;
     object-fit: cover;
   }
+
+  /* ---------- Games I Like ---------- */
+  .games {
+    --banner-h: 75px;
+    width: 600px;
+    max-width: 100%;
+    margin: 30px auto;
+    border: 1px solid #555;
+  }
+
+  .game {
+    position: relative;
+    display: block;
+    height: var(--banner-h);
+    overflow: hidden;
+    background: #222;
+    border-bottom: 1px solid #555;
+    transition: transform 0.3s ease;
+  }
+
+  .game:last-child { border-bottom: 0; }
+
+  .game img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.15);
+    transition: transform 0.3s ease;
+  }
+
+  .game span {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    text-shadow: 0 0 6px black, 0 0 6px black;
+  }
+
+  /* hover: the card and the banner both zoom out a little */
+  .game:hover { transform: scale(0.97); z-index: 1; }
+  .game:hover img { transform: scale(1); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .star { animation: none; }
+    .game, .game img { transition: none; }
+  }
 </style>
 </head>
-<BODY>
+<body>
 <img class="bg" src="intro.gif" alt="">
 <img src="pfp.png" class="pfp" alt="my profile picture">
 <h1> Fafnir's Bio </h1>
 <p> wanna check out my discord server?</p>
 <audio id="song" src="Track.mp3" controls loop></audio>
 <br>
-<input type="range" id="vol" min="0" max="1" step="0.01" value="1" oninput="document.getElementById('song').volume = this.value">
+<input type="range" id="vol" min="0" max="1" step="0.01" value="1" aria-label="Volume" oninput="document.getElementById('song').volume = this.value">
 <br>
-<svg class="star" width="200" height="200">
+<svg class="star" width="200" height="200" aria-hidden="true">
 <polygon points="100,10 121,71 186,72 134,111 153,173 100,136 47,173 66,111 14,72 79,71" fill="white" stroke="mediumpurple" stroke-width="3" />
 </svg>
 <br>
 <a href="https://discord.gg/fwSYQZfZw" target="_blank">Join my Discord</a>
+
+<h2>Games I Like</h2>
+<div class="games">
+  <div class="game"><img src="persona5royal.png" alt=""><span>Persona 5 Royal</span></div>
+  <div class="game"><img src="minecraft.png" alt=""><span>Minecraft</span></div>
+  <div class="game"><img src="miside.png" alt=""><span>MiSide</span></div>
+  <div class="game"><img src="cyberpunk2077.png" alt=""><span>Cyberpunk 2077</span></div>
+</div>
 </body>
 </html>
