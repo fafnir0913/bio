@@ -51,7 +51,6 @@
     width: 600px;
     max-width: 100%;
     margin: 30px auto;
-  
   }
 
   .game {
@@ -59,10 +58,10 @@
     display: block;
     height: var(--banner-h);
     overflow: hidden;
-    background: #222;
+    background: transparent;
+    text-decoration: none;
     transition: transform 0.3s ease;
   }
-
 
   .game img {
     width: 100%;
@@ -110,10 +109,10 @@
 
 <h2>Games I Like</h2>
 <div class="games">
-  <div class="game"><img src="persona5royal.png" alt=""><span>Persona 5 Royal</span></div>
-  <div class="game"><img src="minecraft.png" alt=""><span>Minecraft</span></div>
-  <div class="game"><img src="miside.png" alt=""><span>MiSide</span></div>
-  <div class="game"><img src="cyberpunk2077.png" alt=""><span>Cyberpunk 2077</span></div>
+  <a class="game" href="https://store.steampowered.com/app/1687950/" target="_blank" rel="noopener"><img src="persona5royal.png" alt=""><span>Persona 5 Royal</span></a>
+  <a class="game" href="https://www.minecraft.net/" target="_blank" rel="noopener"><img src="minecraft.png" alt=""><span>Minecraft</span></a>
+  <a class="game" href="https://store.steampowered.com/app/2527500/MiSide/" target="_blank" rel="noopener"><img src="miside.png" alt=""><span>MiSide</span></a>
+  <a class="game" href="https://store.steampowered.com/app/1091500/" target="_blank" rel="noopener"><img src="cyberpunk2077.png" alt=""><span>Cyberpunk 2077</span></a>
 </div>
 </body>
 </html>
